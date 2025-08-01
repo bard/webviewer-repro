@@ -1,0 +1,22 @@
+/* inter.css - System font stack with Inter-like fallbacks */
+
+/* Modern system font stack that closely matches Inter */
+:root {
+  font-family: 
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    'Roboto',
+    'Helvetica Neue',
+    'Arial',
+    'Noto Sans',
+    sans-serif,
+    'Apple Color Emoji',
+    'Segoe UI Emoji',
+    'Segoe UI Symbol',
+    'Noto Color Emoji';
+}
+
+html, body, h1, h2, h3, h4, h5, h6, p, span, div, button, input, textarea, select {
+  font-family: inherit !important;
+}
